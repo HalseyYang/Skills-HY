@@ -60,6 +60,16 @@ cd ~/.workbuddy/skills && GIT_TERMINAL_PROMPT=0 git -c http.version=HTTP/1.1 pus
   `2026-self-study-pms.md`，新增 6 个 references 文档）+ 本 memory.md。
   提交 `243e8d5`，HTTP/1.1 前缀推送一次成功（`7c2ad2a..243e8d5 main -> main`，耗时 5s）。
 
+- **2026-10-23**：46 files changed, +1494 / -2073。核心为三个法规技能的内容重构：
+  `fda-510k-pathway`、`hfe-human-factors`、`mdr-tech-doc-generator` 的 SKILL.md 修改 +
+  删除各自的 `2026-self-study-*.md` 旧文档，新增 11 个 audit/submission 类 references
+  （audit-grade-deliverable-standards、fda-deficiency-playbook、se-comparison-audit-template、
+  hfe-submission-templates、ai-act-compliance-checklist、cer-audit-guide、eudamed-registration-guide、
+  gspr-annex1-full-checklist、nb-rejection-database 等）；删除 `mdr_gap_analyzer.py`；
+  `pms-vigilance-minder` 恢复 `_icon.png`；另有 19 个 `_skillhub_meta.json` 元数据刷新。
+  提交 `734b543`。网络 `curl` 返回 200，HTTP/1.1 前缀推送一次成功
+  （`243e8d5..734b543 main -> main`）。工作树干净，本地/远程 HEAD 一致。
+
 ## 记录习惯
 - 每次运行：先读本文件；结束后仅追加一行执行历史摘要（日期 / 变更规模 / commit sha / 是否成功）。
 - 不写入完整输出或文件清单正文。
