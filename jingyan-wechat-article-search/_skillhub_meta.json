@@ -1,0 +1,11 @@
+{
+  "name": "精研公众号文章搜索",
+  "installedAt": 1794206130801,
+  "source": "marketplace",
+  "version": "1.0.0",
+  "skillId": "skill_2115770846156107776",
+  "pay_mode": 0,
+  "description_zh": "精研公众号文章搜索：用于按关键词检索微信公众号文章并支持时间区间与来源筛选，当用户要找某主题的历史推文或做素材搜集时触发。",
+  "description_en": "Search WeChat official-account articles by keyword with time-range and source filters. Trigger on article lookup and material collection.",
+  "iconSource": "letter:auto"
+}

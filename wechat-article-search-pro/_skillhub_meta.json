@@ -1,0 +1,23 @@
+{
+  "name": "微信公众号文章搜索",
+  "installedAt": 1794206142270,
+  "source": "marketplace",
+  "version": "1.0.2",
+  "skillId": "skill_2118682587194695680",
+  "pay_mode": 0,
+  "examples_zh": [
+    "找最近七天关于人工智能的公众号文章，只给五条标题和原文链接。",
+    "按我提供的公众号微信号列出最近文章，保留发布时间和摘要。",
+    "把我给的公众号文章链接逐篇整理成 Markdown，保留作者和原文地址。"
+  ],
+  "examples_en": [
+    "Find WeChat Official Account articles on AI from the past week and show five titles with source links.",
+    "List the latest articles from the WeChat Official Account ID I provide, with dates and summaries.",
+    "Export the WeChat article URLs I provide as separate Markdown files, keeping authors and source links."
+  ],
+  "description_zh": "按关键词或指定微信公众号查找文章，整理标题、摘要与原文链接；也可将指定文章的正文逐篇导出为 Markdown，保留原作者与来源。",
+  "description_en": "Find WeChat Official Account articles by keyword or account, review titles, summaries and source links, and export selected articles as individual Markdown files with attribution.",
+  "iconSource": "https://openplatform-cdn.codebuddy.cn/public/common/capability_cover/97e0e149-1177-4c4d-a2ba-afa12a09976d/b2563448-a56c-4a84-b588-c5dd735a3b0d.png",
+  "iconLocalPath": "C:\\Users\\ThinkBook\\.workbuddy\\skills\\wechat-article-search-pro\\_icon.png",
+  "iconDownloadedFrom": "https://openplatform-cdn.codebuddy.cn/public/common/capability_cover/97e0e149-1177-4c4d-a2ba-afa12a09976d/b2563448-a56c-4a84-b588-c5dd735a3b0d.png"
+}

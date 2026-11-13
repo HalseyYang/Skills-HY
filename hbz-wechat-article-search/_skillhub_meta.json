@@ -1,0 +1,11 @@
+{
+  "name": "公众号文章搜索",
+  "installedAt": 1794206134716,
+  "source": "marketplace",
+  "version": "1.0.0",
+  "skillId": "skill_2117044725755260928",
+  "pay_mode": 0,
+  "description_zh": "搜索微信公众号文章，覆盖科技/AI、社会热点、财经、教育、职场等各类中文资讯，支持关键词检索与列表输出。",
+  "description_en": "Search WeChat official account articles across tech, finance, education and more, with keyword search and structured result lists.",
+  "iconSource": "letter:auto"
+}

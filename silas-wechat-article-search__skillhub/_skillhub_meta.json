@@ -1,0 +1,15 @@
+{
+  "slug": "silas-wechat-article-search",
+  "name": "Silas WeChat Article Search",
+  "version": "2.0.0",
+  "installedAt": 1794206159163,
+  "source": "skillhub",
+  "namespace": "clawhub_aohoyo",
+  "canonicalName": "@clawhub_aohoyo/silas-wechat-article-search",
+  "iconSource": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/27205dc2-3c4b-4854-85b1-8902f05745a3.png",
+  "labels": {
+    "requires_api_key": "true"
+  },
+  "iconLocalPath": "C:\\Users\\ThinkBook\\.workbuddy\\skills\\silas-wechat-article-search__skillhub\\_icon.png",
+  "iconDownloadedFrom": "https://cloudcache.tencent-cloud.com/qcloud/ui/static/other_external_resource/27205dc2-3c4b-4854-85b1-8902f05745a3.png"
+}

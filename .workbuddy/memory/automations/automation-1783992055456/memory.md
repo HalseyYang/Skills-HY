@@ -70,6 +70,10 @@ cd ~/.workbuddy/skills && GIT_TERMINAL_PROMPT=0 git -c http.version=HTTP/1.1 pus
   提交 `734b543`。网络 `curl` 返回 200，HTTP/1.1 前缀推送一次成功
   （`243e8d5..734b543 main -> main`）。工作树干净，本地/远程 HEAD 一致。
 
+- **2026-11-06**：24 files changed, +50 / -375。19 个 `_skillhub_meta.json` 元数据刷新 +
+  `find-skills` 技能更新（SKILL.md/README.md/_meta.json 修改，删除 LICENSE）+ 本 memory.md。
+  提交 `a1170cc`，HTTP/1.1 前缀推送一次成功（`734b543..a1170cc main -> main`）。工作树干净。
+
 ## 记录习惯
 - 每次运行：先读本文件；结束后仅追加一行执行历史摘要（日期 / 变更规模 / commit sha / 是否成功）。
 - 不写入完整输出或文件清单正文。

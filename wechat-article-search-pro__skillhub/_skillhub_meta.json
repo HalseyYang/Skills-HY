@@ -1,0 +1,12 @@
+{
+  "slug": "wechat-article-search-pro",
+  "name": "公众号文章搜索",
+  "version": "1.0.0",
+  "installedAt": 1794206161395,
+  "source": "skillhub",
+  "namespace": "user_b50eba52",
+  "canonicalName": "@user_b50eba52/wechat-article-search-pro",
+  "labels": {
+    "requires_api_key": "false"
+  }
+}
