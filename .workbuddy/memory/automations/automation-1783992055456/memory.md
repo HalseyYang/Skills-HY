@@ -74,6 +74,14 @@ cd ~/.workbuddy/skills && GIT_TERMINAL_PROMPT=0 git -c http.version=HTTP/1.1 pus
   `find-skills` 技能更新（SKILL.md/README.md/_meta.json 修改，删除 LICENSE）+ 本 memory.md。
   提交 `a1170cc`，HTTP/1.1 前缀推送一次成功（`734b543..a1170cc main -> main`）。工作树干净。
 
+- **2026-11-13**：85 files changed, +12809 / -23。主要为本月新增的一批微信文章搜索类技能
+  （wechat-article-search 及其变体 8 个目录、hbz/jingyan/wb/wechat-article-collector/
+  wechat-article-search-pro 等）+ ima-skills 大重构（新增 knowledge-base/notes 子技能与
+  .history，删除 _icon.svg/workbuddy.json）+ `.backup-ima-skills-20261109140934` 备份目录 +
+  4 个 `_skillhub_meta.json` 刷新 + 本 memory.md。
+  提交 `2efd304`，HTTP/1.1 前缀推送一次成功（`a1170cc..2efd304 main -> main`）。
+  工作树干净，本地/远程 HEAD 一致。
+
 ## 记录习惯
 - 每次运行：先读本文件；结束后仅追加一行执行历史摘要（日期 / 变更规模 / commit sha / 是否成功）。
 - 不写入完整输出或文件清单正文。
