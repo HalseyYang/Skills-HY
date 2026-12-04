@@ -86,6 +86,13 @@ cd ~/.workbuddy/skills && GIT_TERMINAL_PROMPT=0 git -c http.version=HTTP/1.1 pus
   本 memory.md。提交 `57f3e35`，HTTP/1.1 前缀推送一次成功（`2efd304..57f3e35 main -> main`）。
   工作树干净。
 
+- **2026-11-27**：15 files changed, +862 / -693。12 个 `_skillhub_meta.json` 元数据刷新 +
+  `wb-wechat-article-search` 技能大更新（SKILL.md、_skillhub_meta.json、scripts/search_wechat.js 均改动）
+  + 本 memory.md。提交 `404152a`。推送首次连接层失败（`Failed to connect to github.com:443 after 21053 ms`），
+  但 `curl` 返回 200 → 判定为间歇性网络抖动，非凭据/SSL 问题；重试一次即成功
+  （`57f3e35..404152a main -> main`）。本地/远程 HEAD 一致，工作树干净。
+  经验补充：curl 200 但 push 连接超时时，先复测 curl 再原样重试 push 一次即可，勿改 git 配置。
+
 ## 记录习惯
 - 每次运行：先读本文件；结束后仅追加一行执行历史摘要（日期 / 变更规模 / commit sha / 是否成功）。
 - 不写入完整输出或文件清单正文。
