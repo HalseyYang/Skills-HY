@@ -93,6 +93,10 @@ cd ~/.workbuddy/skills && GIT_TERMINAL_PROMPT=0 git -c http.version=HTTP/1.1 pus
   （`57f3e35..404152a main -> main`）。本地/远程 HEAD 一致，工作树干净。
   经验补充：curl 200 但 push 连接超时时，先复测 curl 再原样重试 push 一次即可，勿改 git 配置。
 
+- **2026-12-04**：13 files changed, +20 / -12。12 个 `_skillhub_meta.json` 元数据刷新 +
+  本 memory.md。提交 `a61365a`，HTTP/1.1 前缀推送一次成功（`404152a..a61365a main -> main`）。
+  工作树干净（memory.md 本条摘要将在下次运行随提交入库）。
+
 ## 记录习惯
 - 每次运行：先读本文件；结束后仅追加一行执行历史摘要（日期 / 变更规模 / commit sha / 是否成功）。
 - 不写入完整输出或文件清单正文。
