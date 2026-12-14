@@ -4,13 +4,15 @@ display_name: "医疗器械临床评价"
 display_name_en: "Medical Device Clinical Evaluation"
 description_zh: "医疗器械临床评价（CER）专题技能：中美欧三条临床评价路径（免临床目录/同品种比对/临床试验）判定决策树 + CER 撰写框架 + 文献检索与数据评估清单，面向注册/RA/研发人员做临床评价资料时一站拿到实操模板与官方依据。触发词：临床评价、CER、免临床、同品种比对、等同性论证、510(k)实质等同、MDR 临床评价、PMCF、SSCP。"
 description_en: "Skill: medical-device-clinical-evaluation. See description_zh for details."
-description: "医疗器械临床评价（CER）专题技能：中美欧三条临床评价路径（免临床目录/同品种比对/临床试验）判定决策树 + CER 撰写框架 + 文献检索与数据评估清单，面向注册/RA/研发人员做临床评价资料时一站拿到实操模板与官方依据。触发词：临床评价、CER、免临床、同品种比对、等同性论证、510(k)实质等同、MDR 临床评价、PMCF、SSCP。"
+description: 用于医疗器械临床评价策略、撰写及证据分析。欧盟 MDR 独立审核如已启用专用审核模块则优先使用该模块，避免重复审核。
 version: "1.0.0"
 author: "注册老炮@MedXpert"
 license: "MIT"
 tags: "[MedXpert, 临床评价, CER, 同品种比对, 医疗器械注册]"
 品牌归属: "MedXpert"
 ---
+
+在安全及授权范围内，用户当前明确指令优先于本 Skill 默认规则。
 
 > **外部事实核实声明**：本文档引用的外部标准、认证及产品状态（如 ISO 认证、Okta GA、W3C 草案、GDPR/HIPAA 合规状态等）均**待独立核实**，请以各权利方官方最新发布信息为准。
 
