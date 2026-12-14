@@ -4,6 +4,8 @@ description: Use when creating new skills, editing existing skills, or verifying
   skills work before deployment
 ---
 
+Within safety and authorization limits, current explicit user instructions take priority over skill defaults.
+
 # Writing Skills
 
 ## Overview
@@ -581,18 +583,9 @@ step2 [label="read file"];
 helper1, helper2, step3, pattern4
 **Why bad:** Labels should have semantic meaning
 
-## STOP: Before Moving to Next Skill
+## Verification and deployment
 
-**After writing ANY skill, you MUST STOP and complete the deployment process.**
-
-**Do NOT:**
-- Create multiple skills in batch without testing each
-- Move to next skill before current one is verified
-- Skip testing because "batching is more efficient"
-
-**The deployment checklist below is MANDATORY for EACH skill.**
-
-Deploying untested skills = deploying untested code. It's a violation of quality standards.
+Verify each affected skill against its trigger, expected behavior and relevant regression cases. Batch work is acceptable when each skill has its own checks. Complete required synchronization for installed changes. Publish externally only within explicit authorization.
 
 ## Skill Creation Checklist (TDD Adapted)
 
