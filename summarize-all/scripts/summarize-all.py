@@ -235,7 +235,7 @@ def call_api(prompt, model=None, temperature=0.7, timeout=90, stream=False):
     
     endpoint = cfg['endpoint']
     api_key = cfg['key']
-    model = model or cfg.get('model', 'gpt-4o-mini')
+    model = model or cfg.get('model') or os.getenv('SUMMARY_MODEL') or 'gpt-4o-mini'
     
     data = {
         "model": model,
@@ -592,7 +592,7 @@ def fetch_image(path):
         if not cfg.get('endpoint') or not cfg.get('key'):
             return "[API not configured]"
         data = {
-            "model": cfg.get('model', 'gpt-4o-mini'),
+            "model": cfg.get('model') or os.getenv('SUMMARY_MODEL') or 'gpt-4o-mini',
             "messages": [{"role": "user", "content": [
                 {"type": "text", "text": "Describe this image thoroughly."},
                 {"type": "image_url", "image_url": {"url": f"data:image/jpeg;base64,{img_data[:500000]}"}}
