@@ -1,6 +1,6 @@
 ---
 name: humanizer
-description: "Remove signs of AI-generated writing from text. Use when editing or reviewing text to make it sound more natural and human-written. Detects and fixes patterns including: inflated symbolism, promotional language, superficial analyses, vague attributions, em dash overuse, rule of three, AI vocabulary words, negative parallelisms, and excessive conjunctive phrases."
+description: Use for explicitly requested natural prose editing. Preserve technical definitions, evidence strength, numbers and citations.
 description_zh: "去除文本中的 AI 写作痕迹"
 description_en: "Remove AI writing patterns from text"
 version: 2.1.1
@@ -12,6 +12,8 @@ allowed-tools:
   - Glob
   - AskUserQuestion
 ---
+
+Within safety and authorization limits, current explicit user instructions take priority over skill defaults.
 
 # Humanizer: Remove AI Writing Patterns
 
