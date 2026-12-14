@@ -214,7 +214,7 @@ def generate_slide(
     try:
         client = get_gemini_client()
         response = client.models.generate_content(
-            model="gemini-3-pro-image-preview",
+            model=os.getenv("IMAGE_GENERATION_MODEL") or "gemini-3-pro-image-preview",
             contents=prompt,
             config=types.GenerateContentConfig(
                 response_modalities=["IMAGE"],
