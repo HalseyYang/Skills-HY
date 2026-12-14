@@ -1,7 +1,9 @@
 ---
 name: "fda-consultant-specialist"
-description: FDA regulatory consultant for medical device companies. Provides 510(k)/PMA/De Novo pathway guidance, QSR (21 CFR 820) compliance, HIPAA assessments, and device cybersecurity. Use when user mentions FDA submission, 510(k), PMA, De Novo, QSR, premarket, predicate device, substantial equivalence, HIPAA medical device, or FDA cybersecurity.
+description: 用于 FDA 医疗器械跨路径策略或综合注册咨询。单独的指南检索、510(k) 路径或 BDD 评估优先由对应专项模块处理。
 ---
+
+在安全及授权范围内，用户当前明确指令优先于本 Skill 默认规则。
 
 # FDA Consultant Specialist
 
