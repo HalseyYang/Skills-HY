@@ -1,15 +1,9 @@
 ---
 name: meddev-document-review
-description: Expert review, editing, and drafting of medical device
-  registration, FDA submission, EU MDR technical documentation, clinical
-  evaluation, risk management, standards compliance, labeling, IFU, software,
-  cybersecurity, usability, PMS/PMCF, and client regulatory documents. Use when
-  the user provides documents, excerpts, tables, protocols, reports,
-  submissions, deficiency letters, reviewer questions, or draft claims and asks
-  for professional comments, modification suggestions, redlines, gap analysis,
-  writing, rewriting, translation-polishing, audit-style review, or document
-  package preparation.
+description: 用于医疗器械注册文件的综合审核、起草或修订。单一临床评价、风险管理或人因问题优先采用对应专项方法，跨文件一致性审核仅引入涉及的专业模块。
 ---
+
+在安全及授权范围内，用户当前明确指令优先于本 Skill 默认规则。
 
 # MedDev Document Review
 
