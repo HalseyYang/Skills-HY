@@ -1,11 +1,6 @@
 ---
 name: bioray-ppt-delivery
-description: >
-  丽和康 Bioray 的固定 PPT 交付流程（全链路）。当用户要求做 / 生成 / 制作 / 编辑 PPT、演示文稿、
-  幻灯片、课件、汇报材料、竞标材料、培训材料时使用。先做需求对齐（四个决策点），再按双轨（PPTX / 16:9 HTML）
-  生成，执行覆盖率自检（LibreOffice→PDF→PNG 量化非白像素占比），最后按品牌基线交付。
-  覆盖范围：丽和康全部对内/对外 PPT 交付物，不限于法规主题。
-  触发词：做PPT、生成PPT、PPT流程、出片、培训课件、竞标材料、汇报材料。
+description: 用于丽和康 BIORAY 内外部演示文稿交付及明确指定其品牌的任务。保留需求对齐、模板、覆盖率检查和交付规范。
 agent_created: true
 allowed-tools:
   - Read
@@ -17,6 +12,8 @@ allowed-tools:
   - AskUserQuestion
   - Skill
 ---
+
+在安全及授权范围内，用户当前明确指令优先于本 Skill 默认规则。
 
 # 丽和康 Bioray PPT 交付流程
 
