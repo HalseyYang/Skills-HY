@@ -1,9 +1,11 @@
 ---
 name: de-ai-ify
 version: 1.0.0
-description: 将AI生成的机械化文本转换为自然、有人情味的人类写作风格
+description: 用户明确要求中文自然化润色时使用，保留专业术语、证据强度、数字和引用。
 author: ieou新知
 ---
+
+在安全及授权范围内，用户当前明确指令优先于本 Skill 默认规则。
 
 # 去除AI味 (De-AI-ify)
 
