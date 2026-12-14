@@ -1,7 +1,9 @@
 ---
 name: medical-device-presales-registration
-description: 医疗器械售前注册策略评估。目标市场明确后，用于根据产品资料判断分类、申报路径、Predicate/Reference Device、测试与临床证据、Pre-Sub/NB 咨询必要性及并行合规要求；所有法规事实当次官方核验，并在内部完成三轮 Regulatory Audit 后交付 final version。完整售前评估默认在对话框提供精简 Executive Summary，并使用内置 clean template 生成完整 Final DOCX；若用户只要 summary 或明确不要文件，则仅按其要求交付。
+description: 仅在需要医疗器械产品售前注册策略评估时使用，单项法规问答无需启动完整项目。目标市场明确后，用于根据产品资料判断分类、申报路径、Predicate/Reference Device、测试与临床证据、Pre-Sub/NB 咨询必要性及并行合规要求；所有法规事实当次官方核验，并在内部完成三轮 Regulatory Audit 后交付 final version。完整售前评估默认在对话框提供精简 Executive Summary，并使用内置 clean template 生成完整 Final DOCX；若用户只要 summary 或明确不要文件，则仅按其要求交付。
 ---
+
+在安全及授权范围内，用户当前明确指令优先于本 Skill 默认规则。
 
 # 医疗器械注册售前策略
 
@@ -9,15 +11,13 @@ description: 医疗器械售前注册策略评估。目标市场明确后，用�
 
 本 Skill 的目标是直接形成可用于售前沟通和项目决策的最终注册策略。所有中间分析、QA、Audit、反证检查和修订均在内部完成。默认不向用户交付草稿、QA Word、审核清单、意见关闭表或内部工作底稿。
 
-工作顺序固定为：
-
-`Target Market Gate → 产品事实提取 → 关键 blocker 判断 → 官方检索 → 路径设计 → 证据策略 → 三轮 Regulatory Audit → 自动修订 → Final Consistency Check → 对话框 Executive Summary + 完整 Final DOCX`
+明确市场与产品边界后，可并行核实产品事实、官方依据、路径与证据缺口。交付前完成三轮 Regulatory Audit、问题修订及 Final Consistency Check。完整评估默认交付 Executive Summary 和完整 Final DOCX。
 
 若用户明确只要 summary、只要对话框分析或不要文件，则按用户要求缩减交付物。
 
 不得以“需要 QA”作为终点。Audit 发现的问题必须在输出前修正；无法通过现有产品资料和公开官方证据解决的问题才保留为“待确认”或建议通过 FDA Pre-Sub / NB 咨询确认。
 
-## 必须读取的资源
+## 按适用范围读取资源
 
 1. 项目开始时读取 [intake-triage.md](references/intake-triage.md)，先执行 Target Market Gate。
 2. 研究任何法规、数据库、费用、标准、Predicate、NB 或时效性事实时读取 [source-evidence-policy.md](references/source-evidence-policy.md)。
